@@ -1,0 +1,14 @@
+# Terraform state files
+*.tfstate
+*.tfstate.backup
+.tfstate.lock.info
+.terraform.lock.hcl
+
+# Local Terraform directory
+.terraform/
+
+# Saved plan files
+*.tfplan
+
+# Sensitive variable files (use with caution and consider exceptions for non-sensitive examples)
+*.tfvars

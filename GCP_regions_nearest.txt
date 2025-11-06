@@ -1,0 +1,26 @@
+Welcome to Google Cloud! To give you the best performance and lowest latency 
+for your applications, Google Cloud has a dedicated region located right in 
+Mexico.
+
+The closest Google Cloud region to you in Mexico is northamerica-south1, 
+located in Querétaro. This region was recently opened and is designed to 
+provide low latency and high performance for users in Mexico and the 
+surrounding areas.
+
+Additionally, other regions in North and South America might also offer good 
+connectivity depending on your specific needs:
+
+North America:
+us-central1 (Iowa, USA)
+us-west1, us-west2, us-west3, us-west4 (Western USA)
+us-east1, us-east4, us-east5 (Eastern USA)
+northamerica-northeast1 (Montreal, Canada)
+northamerica-northeast2 (Toronto, Canada)
+
+South America:
+southamerica-east1 (São Paulo, Brazil)
+southamerica-west1 (Santiago, Chile)
+
+You can explore these regions in the Google Cloud Console to see which one 
+best fits your project's requirements for latency, service availability, 
+and cost.
